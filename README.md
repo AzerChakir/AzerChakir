@@ -59,5 +59,9 @@ I like building things end to end — from LLM-powered tools and network securit
   <img src="https://streak-stats.demolab.com?user=AzerChakir&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub streak"/>
 </p>
 <p align="center">
-  <img src="https://ghchart.rshah.org/2F81F7/AzerChakir" alt="Contribution graph" width="95%"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AzerChakir/AzerChakir/output/github-snake-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/AzerChakir/AzerChakir/output/github-snake.svg" />
+    <img alt="Snake eating my contributions" src="https://raw.githubusercontent.com/AzerChakir/AzerChakir/output/github-snake-dark.svg" width="95%" />
+  </picture>
 </p>
