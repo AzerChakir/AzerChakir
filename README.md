@@ -1,45 +1,62 @@
-
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=700&size=30&pause=1200&color=00D9FF&center=true&vCenter=true&width=700&height=60&lines=Hi+I'm+Azer+Benchkir+%F0%9F%91%8B;Computer+Science+student+%40+ENSI;AI+%E2%80%A2+Security+%E2%80%A2+DevOps+%E2%80%A2+Embedded"
+       alt="Typing intro" />
+</p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=700&size=34&pause=1200&color=00D9FF&center=true&vCenter=true&width=700&height=60&lines=Hi+I'm+Azer+Benchkir+%F0%9F%91%8B"
-       alt="Typing SVG" />
+  <a href="https://www.linkedin.com/in/azer-benchkir-b80401306/"><img src="https://img.shields.io/badge/LinkedIn-Azer%20Benchkir-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:azar.benchkir@ensi-uma.tn"><img src="https://img.shields.io/badge/Email-Contact%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <img src="https://komarev.com/ghpvc/?username=AzerChakir&style=for-the-badge&color=0A66C2&label=Profile+views" alt="Profile views"/>
 </p>
 
-# 🧑🏻‍💻 Azer Chakir
-Hi 👋, I'm  Azer Chakir A Computer Science Student at ENSI - Ecole Nationale des Sciences de l'Informatique
+## 👋 About me
 
-<!-- Badge row -->
+I'm a Computer Science engineering student at **ENSI** (École Nationale des Sciences de l'Informatique, Manouba, Tunisia).
+I like building things end to end — from LLM-powered tools and network security experiments to embedded RTOS code and mobile apps.
+
+- 🔭 Currently working on **AI-assisted code review** and **ML-based network intrusion detection**
+- 🛡️ Interested in **cybersecurity**, **DevOps / cloud** and **systems programming**
+- 🤝 Open to internships and collaboration on interesting projects
+- 💬 Ask me about Python, C, Docker or Linux
+
+## 🚀 Featured projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| [**myreviewer**](https://github.com/AzerChakir/myreviewer) | AI-powered GitHub PR review assistant: LLM analysis via webhooks, deployed on Azure Kubernetes with CI/CD and Prometheus/Grafana monitoring | Python · Docker · K8s · Azure |
+| [**IDS**](https://github.com/AzerChakir/IDS) | Intrusion Detection System for network traffic | Python |
+| [**AI-driven firewall**](https://github.com/AzerChakir/AI-driven-firewall-for-LAN-wLAN-analysis) | Machine-learning analysis of LAN/WLAN traffic for firewall decisions | Python · Jupyter |
+| [**TLS Cipher Policy Testing Lab**](https://github.com/AzerChakir/TLS-Cipher-Policy-Testing-Lab) | Lab for testing and auditing TLS cipher-suite policies | Python |
+| [**MOFAAM-App**](https://github.com/AzerChakir/MOFAAM-App) | Application project written in Rust | Rust |
+| [**rtos-26-iot**](https://github.com/AzerChakir/rtos-26-iot-azer) | Real-time OS / IoT embedded work | C |
+| [**Compilation_Pascal**](https://github.com/AzerChakir/Compilation_Pascal) | A Pascal-subset compiler | C |
+
+## 🛠️ Tech stack
+
+**Languages**
+<p>
+  <img src="https://skillicons.dev/icons?i=python,c,cpp,java,kotlin,rust,js,ts,php" alt="Languages"/>
+</p>
+
+**Web, data & frameworks**
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,react,fastapi,mysql" alt="Frameworks"/>
+</p>
+
+**DevOps, cloud & tools**
+<p>
+  <img src="https://skillicons.dev/icons?i=docker,kubernetes,azure,githubactions,prometheus,grafana,git,github,bash,linux,kali,vscode" alt="Tools"/>
+</p>
+
+## 📊 GitHub stats
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/azer-benchkir-b80401306/">
-    <img src="https://img.shields.io/badge/LinkedIn-Azer%20Benchkir-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-  </a>
-
-  <a href="https://github.com/AzerChakir">
-    <img src="https://img.shields.io/badge/GitHub-AzerChakir-181717?style=for-the-badge&logo=github&logoColor=white"/>
-  </a>
-
-  <a href="mailto:azar.benchkir@ensi-uma.tn">
-    <img src="https://img.shields.io/badge/Email-azar.benchkir%40ensi--uma.tn-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-  </a>
+  <img height="170" src="https://github-readme-stats-sigma-five.vercel.app/api?username=AzerChakir&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=2F81F7&icon_color=2F81F7&text_color=C9D1D9" alt="GitHub stats"/>
+  <img height="170" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=AzerChakir&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=2F81F7&text_color=C9D1D9&langs_count=8" alt="Top languages"/>
 </p>
-
-
-## 💫 About Me
-- 💻 Passionate about software development and modern technologies.
-- 🌱 Always learning and improving through projects.
-- 🤝 Open to collaboration on interesting ideas.
-
-# 💻 Tech Stack & Tools
-
-<p >
-  <img src="https://skillicons.dev/icons?i=python,c,cpp,java,kotlin,js,php,html,css,react,fastapi,mysql,bash,git,github,docker,vscode,linux,windows" />
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=AzerChakir&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub streak"/>
 </p>
-
-
-
-# 📊 GitHub Analytics
-<div align="center">
-  <img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api?username=AzerChakir&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=2F81F7&icon_color=2F81F7&text_color=C9D1D9"/>
-  <img height="180em" src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=AzerChakir&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=2F81F7&text_color=C9D1D9&langs_count=8"/>
-</div>
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=AzerChakir&theme=tokyo-night&hide_border=true&bg_color=0D1117" alt="Contribution graph" width="95%"/>
+</p>
