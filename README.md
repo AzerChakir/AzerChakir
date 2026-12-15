@@ -28,8 +28,7 @@ I like building things end to end — from LLM-powered tools and network securit
 | [**IDS**](https://github.com/AzerChakir/IDS) | Intrusion Detection System for network traffic | Python |
 | [**AI-driven firewall**](https://github.com/AzerChakir/AI-driven-firewall-for-LAN-wLAN-analysis) | Machine-learning analysis of LAN/WLAN traffic for firewall decisions | Python · Jupyter |
 | [**TLS Cipher Policy Testing Lab**](https://github.com/AzerChakir/TLS-Cipher-Policy-Testing-Lab) | Lab for testing and auditing TLS cipher-suite policies | Python |
-| [**MOFAAM-App**](https://github.com/AzerChakir/MOFAAM-App) | Application project written in Rust | Rust |
-| [**rtos-26-iot**](https://github.com/AzerChakir/rtos-26-iot-azer) | IoT and real-time OS (RTOS) embedded work | C · IoT |
+| [**MOFAAM-App**](https://github.com/AzerChakir/MOFAAM-App) | Focus and distration blocking application written in Rust | Rust |
 | [**Compilation_Pascal**](https://github.com/AzerChakir/Compilation_Pascal) | A Pascal-subset compiler | C |
 
 ## 🛠️ Tech stack
