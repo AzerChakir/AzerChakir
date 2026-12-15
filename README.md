@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=700&size=30&pause=1200&color=00D9FF&center=true&vCenter=true&width=700&height=60&lines=Hi+I'm+Azer+Benchkir+%F0%9F%91%8B;Computer+Science+student+%40+ENSI;AI+%E2%80%A2+Security+%E2%80%A2+DevOps+%E2%80%A2+Embedded"
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=700&size=30&pause=1200&color=00D9FF&center=true&vCenter=true&width=700&height=60&lines=Hi+I'm+Azer+Benchkir+%F0%9F%91%8B;Computer+Science+student+%40+ENSI;AI+%E2%80%A2+Security+%E2%80%A2+IoT+%E2%80%A2+Embedded"
        alt="Typing intro" />
 </p>
 
@@ -12,12 +12,12 @@
 ## 👋 About me
 
 I'm a Computer Science engineering student at **ENSI** (École Nationale des Sciences de l'Informatique, Manouba, Tunisia).
-I like building things end to end — from LLM-powered tools and network security experiments to embedded RTOS code and mobile apps.
+I like building things end to end — from LLM-powered tools and network security experiments to IoT devices, embedded RTOS code and mobile apps.
 
 - 🔭 Currently working on **AI-assisted code review** and **ML-based network intrusion detection**
-- 🛡️ Interested in **cybersecurity**, **DevOps / cloud** and **systems programming**
+- 🛡️ Interested in **cybersecurity**, **IoT & embedded systems** and **systems programming**
 - 🤝 Open to internships and collaboration on interesting projects
-- 💬 Ask me about Python, C, Docker or Linux
+- 💬 Ask me about Python, C, IoT or Linux
 
 ## 🚀 Featured projects
 
@@ -28,7 +28,7 @@ I like building things end to end — from LLM-powered tools and network securit
 | [**AI-driven firewall**](https://github.com/AzerChakir/AI-driven-firewall-for-LAN-wLAN-analysis) | Machine-learning analysis of LAN/WLAN traffic for firewall decisions | Python · Jupyter |
 | [**TLS Cipher Policy Testing Lab**](https://github.com/AzerChakir/TLS-Cipher-Policy-Testing-Lab) | Lab for testing and auditing TLS cipher-suite policies | Python |
 | [**MOFAAM-App**](https://github.com/AzerChakir/MOFAAM-App) | Application project written in Rust | Rust |
-| [**rtos-26-iot**](https://github.com/AzerChakir/rtos-26-iot-azer) | Real-time OS / IoT embedded work | C |
+| [**rtos-26-iot**](https://github.com/AzerChakir/rtos-26-iot-azer) | IoT and real-time OS (RTOS) embedded work | C · IoT |
 | [**Compilation_Pascal**](https://github.com/AzerChakir/Compilation_Pascal) | A Pascal-subset compiler | C |
 
 ## 🛠️ Tech stack
@@ -43,9 +43,9 @@ I like building things end to end — from LLM-powered tools and network securit
   <img src="https://skillicons.dev/icons?i=html,css,react,fastapi,mysql" alt="Frameworks"/>
 </p>
 
-**DevOps, cloud & tools**
+**IoT, embedded & tools**
 <p>
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes,azure,githubactions,prometheus,grafana,git,github,bash,linux,kali,vscode" alt="Tools"/>
+  <img src="https://skillicons.dev/icons?i=arduino,raspberrypi,docker,git,github,bash,linux,kali,vscode" alt="Tools"/>
 </p>
 
 ## 📊 GitHub stats
