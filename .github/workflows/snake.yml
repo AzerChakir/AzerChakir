@@ -5,7 +5,7 @@ on:
     - cron: "0 0 * * *" # every day at midnight UTC
   workflow_dispatch:
   push:
-    branches: [main, improve-profile-readme]
+    branches: [main]
 
 permissions:
   contents: write
