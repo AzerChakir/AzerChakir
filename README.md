@@ -54,9 +54,7 @@ I like building things end to end — from LLM-powered tools and network securit
   <img height="170" src="https://github-stats-extended.vercel.app/api?username=AzerChakir&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=2F81F7&icon_color=2F81F7&text_color=C9D1D9" alt="GitHub stats"/>
   <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs?username=AzerChakir&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=2F81F7&text_color=C9D1D9&langs_count=8" alt="Top languages"/>
 </p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=AzerChakir&theme=tokyonight&hide_border=true&background=0D1117" alt="GitHub streak"/>
-</p>
+
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/AzerChakir/AzerChakir/output/github-snake-dark.svg" />
